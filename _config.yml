@@ -11,8 +11,8 @@ locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "James Jiaxing JIAN"
 title_separator          : "-"
-name                     : &name "James Jiaxing JIAN"
-description              : &description "A PhD student at the University of Sydney"   # Update this with a general description of your site, this is the default if not overridden by a page
+name                     : "James Jiaxing JIAN"
+description              : "A PhD student at the University of Sydney"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://jamesjiaxingjian.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,7 +26,7 @@ author:
   avatar           : "profile.jfif"
   name             : "James Jiaxing Jian"
   pronouns         : # example: "she/her"  
-  bio              : "An incoming PhD student at the University of Sydney"
+  bio              : 
   location         : # URL
   employer         : # example:
   uri              : # URL
